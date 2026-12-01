@@ -3,6 +3,8 @@
 A Fire TV remote in the Mac menubar. It is not Amazon's and has nothing to do
 with them.
 
+<img src="screenshot.png" width="266" alt="The remote's window: guide, apps and power; the direction pad; back, home and menu; rewind, play and fast forward; volume and mute; a button for typing text; and a line saying it is connected.">
+
 ## Building
 
 It needs macOS 14 or later and Apple's command line tools
